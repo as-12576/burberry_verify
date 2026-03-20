@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Burberry 官方正品验证</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+ background-image: url("bebabf9fc115ae1e75f91b95b0c8095.jpg");
+background-size: cover;
+background-position: center top;
+background-repeat: no-repeat;      min-height:100vh;
+    display:flex;
+    align-items:center;
+   justify-content:flex-end;
+padding-right: 80px;
+    font-family:"Microsoft YaHei", serif;
+    padding:20px;
+  }
+  .verify-card{
+    background:#fff;
+    max-width:420px;
+    width:100%;
+    padding:40px 30px;
+    border-radius:12px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.08);
+    border-top:5px solid #222;
+    text-align:center;
+  }
+  .brand-logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#222;
+    letter-spacing:3px;
+    margin-bottom:25px;
+  }
+  .watch-img{
+    width:100%;
+    max-width:300px;
+    height:auto;
+    border-radius:8px;
+    margin-bottom:30px;
+  }
+  .title{
+    font-size:24px;
+    font-weight:bold;
+    color:#222;
+    margin-bottom:15px;
+  }
+  .desc{
+    font-size:14px;
+    color:#666;
+    line-height:1.6;
+    margin-bottom:25px;
+  }
+  .verify-input{
+    width:100%;
+    padding:12px 15px;
+    font-size:16px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    text-align:center;
+    margin-bottom:15px;
+  }
+  .verify-btn{
+    width:100%;
+    padding:13px;
+    background:#222;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+  }
+  .verify-btn:hover{
+    background:#000;
+  }
+  .result{
+    margin-top:20px;
+    padding:12px;
+    border-radius:6px;
+    font-weight:bold;
+    display:none;
+  }
+  .success{
+    background:#e8f5e9;
+    color:#2e7d32;
+    border:1px solid #c8e6c9;
+  }
+  .error{
+    background:#ffebee;
+    color:#c62828;
+    border:1px solid #ffcdd2;
+  }
+</style>
+</head>
+<body>
+  <div class="verify-card">
+    <div class="brand-logo">Burberry</div>
+    <!-- 这里已经改成你这张图片的完整文件名 -->
+    <img class="watch-img" src="ecb766f7170379fb75153cf236a5213.jpg" alt="Burberry 官方正品手表">
+    <div class="title">官方正品验证</div>
+    <div class="desc">
+      请输入产品验证码，完成正品身份核验<br>
+      验证码可在产品吊牌或保修卡上查询
+    </div>
+    <input class="verify-input" id="verifyCode" placeholder="请输入6位验证码" maxlength="6">
+    <button class="verify-btn" onclick="checkVerify()">立即验证</button>
+    <div class="result success" id="successResult">✅ 验证成功：您所查询的产品为 Burberry 官方正品</div>
+    <div class="result error" id="errorResult">❌ 验证失败：请确认您输入的验证码是否正确</div>
+  </div>
+
+  <script>
+    function checkVerify() {
+      const code = document.getElementById('verifyCode').value.trim();
+      const successBox = document.getElementById('successResult');
+      const errorBox = document.getElementById('errorResult');
+      
+      successBox.style.display = 'none';
+      errorBox.style.display = 'none';
+      
+      if (code === '951967') {
+        successBox.style.display = 'block';
+      } else {
+        errorBox.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>
